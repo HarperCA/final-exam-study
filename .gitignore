@@ -1,0 +1,24 @@
+# Only publish reviewed source files. Keep generated and runtime data local.
+/*
+!/.gitignore
+!/README.md
+!/server.py
+!/test_accounts.py
+!/export_questions.py
+!/index.html
+!/启动复习系统.cmd
+!/题库/
+/题库/*
+!/题库/accounts.py
+!/题库/bank.py
+!/题库/web.py
+!/题库/初始题库.json
+!/题库/入口.html
+!/题库/前端/
+/题库/前端/*
+!/题库/前端/account.js
+!/题库/前端/api.js
+!/题库/前端/app.js
+!/题库/前端/index.html
+!/题库/前端/style.css
+!/题库/前端/registers.png
